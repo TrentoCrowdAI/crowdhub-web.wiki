@@ -46,16 +46,41 @@ Shows the list of block types. Every block type corrisponds to a div that can be
 ## `WorkflowGraphEditor`
 
 This folder contains the actual graph editor, which is based on [react-diagrams](https://github.com/projectstorm/react-diagrams).
+This library defines different entities:
 
-- how block works and how many are defined
-- models/factories/widgets folders
+- Node
+- Port: object that can have link to connect the port to other ports
+- Link: connection between ports
+- Graph
 
+Eache ntity has a corrisponding Model, Factory and Widget class:
+
+- Model: contains the data and the logic to update the view
+- Widget: React component used to render the entity
+- Factory: instantiates the Model and Widget for the corrisponding entity
+
+The project extends the following entities:
+- BlockNodeModel: extends DefaultNodeModel to add parameters and workflow run status;
+- DefaultBlockNodeFactory;
+- DoBlockNodeModel: extends BlockNodeModel to use the DoBlockRunAdapter;
+- DoBlockNodeFactory;
+- BlockPortModel: extends DefaultPortModel to block the user fromc reating recursive dependencies between the blocks
+- BlockPortFactory
+- WorkflowGraphModel: extends DefaultWorkflowGraphModel;
+- WorkflowEngine: extends DefaultWorkflowEngine to register our factories;
+
+
+Currently there are only two blocks (do and lambda) and lambda blocks use DefaultBlockNodeModel while do blocks use DoBlockNodeModel. This because the do block need to be change it's background color according to the blockingContext parmeter.
+
+refs: [How to add new block types or parameters]()
 
 ## `sidebars/WorkflowSidebar`
 
+This components contains the controls to edit properties of the workflow. It uses the RunControls component to show the state of the latest run.
 
 ## `sidebars/BlockSidebar`
 
+This component shows the controls to edit properties of the selected block.
 
 ## `parameters`
 
