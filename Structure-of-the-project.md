@@ -60,4 +60,5 @@ Notes:
 - Objects returned by this service are instances of classes declared in the models subfolder;
 - Since do blocks have two runs (publish and wait), the adapters/DoBlockRunAdapter.js can be used to treat these two runs as a single one;
 
+TODO: Document about which run is considered as running
 
