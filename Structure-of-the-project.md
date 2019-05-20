@@ -33,5 +33,10 @@ The public folder contains the index.html file and some other static resources (
 
 The Components folder contains all the react components, grouped by folder. Every folder contains different number of subfolders, since some components are more complex than others. Moreover, the Components folder contains the Layout component, which defines the layout used in all the application, and the AppRouter component, which defines the main and default paths. 
 
-* `src/Services`
+* `src/Services/rest`
+
+The Services/rest folder contains the objects that use the API. All the arguments received and objects returned from these services are plain object or primitives. However the structure of objects may different from the JSON received/sent to the API. Because of this, the services have methods to convert the JSON representation to the one used in the application and viceversa.
+
+* `src/Services/RunnableWorkflowService`
+
 
