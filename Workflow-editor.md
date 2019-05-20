@@ -11,7 +11,14 @@ WorkflowEditor
     └── AbstractParameterModel.js
     └── ParametersEngine.js
 ├── sidebars
+    ├── BlockSidebar
+    ├── WorkflowSidebar
+    └── DraggableBlockTypesListSidebar.js
 ├── WorkflowGraphEditor
+    ├── factories
+    ├── models
+    ├── widgets
+    └── WorkflowGraphEditor.js
 ├── WorkflowEditor.js
 └── WorkflowEditorContainer.js
 ```
@@ -31,4 +38,25 @@ Blocks listed in the left sidebar and block type definitions used in across the 
 ## `WorkflowEditor.js`
 
 This component contains the three different sections of the editor and coordinates the communication between them. This component also contains the reference to the WorkflowGraphModel and causes the update of the view through the call to `forceUpdate`.
+
+## `sidebars/DraggableBlockTypesListSidebar.js`
+
+Shows the list of block types. Every block type corrisponds to a div that can be dragged away.
+
+## `WorkflowGraphEditor`
+
+This folder contains the actual graph editor, which is based on [react-diagrams](https://github.com/projectstorm/react-diagrams).
+
+- how block works and how many are defined
+- models/factories/widgets folders
+
+
+## `sidebars/WorkflowSidebar`
+
+
+## `sidebars/BlockSidebar`
+
+
+## `parameters`
+
 
