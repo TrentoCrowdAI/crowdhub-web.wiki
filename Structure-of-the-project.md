@@ -38,7 +38,7 @@ The Components folder contains all the react components, grouped by folder. Ever
 
 ## `src/Components/Workflows/WorkflowsDashboard`
 
-This component contains the editor of the workflow. Ref: [WorkflowEditor]()
+This component contains the editor of the workflow. Ref: [WorkflowEditor](https://github.com/TrentoCrowdAI/servant-web/wiki/Workflow-editor)
 
 ## `src/Services/rest`
 
