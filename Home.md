@@ -7,10 +7,10 @@
 * [Job design](https://github.com/TrentoCrowdAI/servant-web/wiki/DEV---job-design)
 
 # Servant-web User documentation
-* [Login]()
-* [Create a project]()
-* [Upload items]()
-* [Create a workflow]()
-	* [Configure a block]()
-* [Run a workflow]()
-* [Download result of a run]()
+* [Login](https://github.com/TrentoCrowdAI/servant-web/wiki/USER---login)
+* [Create a project](https://github.com/TrentoCrowdAI/servant-web/wiki/USER---create-a-project)
+* [Upload items](https://github.com/TrentoCrowdAI/servant-web/wiki/USER---upload-items)
+* [Create a workflow](https://github.com/TrentoCrowdAI/servant-web/wiki/USER---create-a-workflow)
+	* [Configure a block](https://github.com/TrentoCrowdAI/servant-web/wiki/USER---configure-a-block)
+* [Run a workflow](https://github.com/TrentoCrowdAI/servant-web/wiki/USER---run-a-workflow)
+* [Download result of a run](https://github.com/TrentoCrowdAI/servant-web/wiki/USER---download-result-of-a-run)
