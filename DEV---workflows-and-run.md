@@ -20,4 +20,3 @@ Notes:
 ### Current or latest run
 
 The service takes care of sorting the runs in order of date and, if the workflow is currently running, the application considers as the current run the latest run.
-
