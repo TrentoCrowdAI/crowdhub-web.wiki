@@ -26,13 +26,13 @@ WorkflowEditor
 The workflow editor is composed of three sections: a sidebar on the left, the graph editor on the center and a sidebar on the right.
 The sidebar on the right contains blocks that can be dragged on the graph editor. The sidebar on the right contains workflow properties or block properties (if one is selected).
 
-**NOTE**: unlke the rest of the application, all the components in this directory don't work as usual React components: they use props and state, but they don't get updated. Instead, there are classes (which name ends with the Model word) that hold the state. The WorkflowEditor component handles the logic to update React when a model changes (calling the `forceUpdate` method).
+**NOTE**: unlike the rest of the application, all the components in this directory don't work as usual React components: they use props and state, but they don't get updated. Instead, there are Model classes that hold the state. The WorkflowEditor component handles the logic to update React when a model changes (calling the `forceUpdate` method).
 This approach is used because the library used for the graph editor uses this pattern to allow customization.
 
 
 ## Dynamic loading
 
-All the type of blocks and their parameters are dynamically loaded. The definition of each block is defined in the BlockType resource. Definitiions of BlockTypes are called BlockTypeDefinitions.
+All the type of blocks and their parameters are dynamically loaded. The definition of each block is defined in the BlockType resource. Definitions of BlockTypes are called BlockTypeDefinitions.
 
 Example of a BlockTypeDefinition:
 ```
@@ -59,12 +59,11 @@ Example of a BlockTypeDefinition:
     }
   ]
 }
-
 ```
 
 ### Adding a block to the graph
 
-When a block type is dragged in the editor, a new Block starting from its BlockTypeDefinitio is created. The `name` of the BlockTypeDefinition becomes the `type` of the new block.
+When a block type is dragged in the editor, a new Block. The `name` of the BlockTypeDefinition becomes the `type` of the new block. The DefaultBlockNodeModel will take care of the creation of an id.
 
 ### Parameters, serialization and deserialization
 
@@ -74,7 +73,7 @@ When the block is deserialized, this map gets mapped to a map of ParametersModel
 
 # Components
 
-Below you can find a brief description of the differen components, ordered like they are used in the application.
+Below you can find a brief description of the different components, ordered like they are used in the application.
 
 ## `WorkflowEditorContainer.js`
 
@@ -98,19 +97,19 @@ This library defines different entities:
 - Link: connection between ports
 - Graph
 
-Eache ntity has a corrisponding Model, Factory and Widget class:
+Eache entity has a corrisponding Model, Factory and Widget class:
 
-- Model: contains the data and the logic to update the view
-- Widget: React component used to render the entity
-- Factory: instantiates the Model and Widget for the corrisponding entity
+- ...Model: contains the data and the logic to update the view
+- ...Widget: React component used to render the entity
+- ...Factory: instantiates the Model and Widget for the corrisponding entity
 
 The project extends the following entities:
-- BlockNodeModel: extends DefaultNodeModel to add parameters and workflow run status;
+- DefaultBlockNodeModel: extends DefaultNodeModel to add parameters and workflow run status;
 - DefaultBlockNodeFactory;
-- DoBlockNodeModel: extends BlockNodeModel to use the DoBlockRunAdapter;
+- DoBlockNodeModel: extends DefaultBlockNodeModel to use the DoBlockRunAdapter;
 - DoBlockNodeFactory;
-- BlockPortModel: extends DefaultPortModel to block the user fromc reating recursive dependencies between the blocks
-- BlockPortFactory
+- BlockPortModel: extends DefaultPortModel to block the user from creating recursive dependencies between the blocks;
+- BlockPortFactory;
 - WorkflowGraphModel: extends DefaultWorkflowGraphModel;
 - WorkflowEngine: extends DefaultWorkflowEngine to register our factories;
 
@@ -124,7 +123,7 @@ This component shows the controls to edit properties of the selected block.
 
 ## `parameters`
 
-This folder contains the definition of the parameter models and widgets. A parameter model contains a parameter value and its definition. The widget is responsible to render a HTML control that the user cas use to change the value.
+This folder contains the definition of the parameter models and widgets. A parameter model contains a parameter value and its definition. The widget is responsible to render a HTML control that the user can use to change the value.
 
 Parameters are serialized, deserialized and rendered by the ParametersEngine.
 

@@ -4,7 +4,7 @@
 * [Workflows and Runs](https://github.com/TrentoCrowdAI/servant-web/wiki/DEV---workflows-and-Runs)
 * [How to add new block types or parameters](https://github.com/TrentoCrowdAI/servant-web/wiki/DEV---add-block-type-or-parameters)
 * [Tests](https://github.com/TrentoCrowdAI/servant-web/wiki/DEV---tests)
-
+* [Job design](https://github.com/TrentoCrowdAI/servant-web/wiki/DEV---job-design)
 
 # Servant-web User documentation
 * [Login]()

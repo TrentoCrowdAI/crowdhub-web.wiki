@@ -9,7 +9,7 @@ servant-web
         ├── Projects
         ├── Sidebar
         ├── Workflows
-            └── Layout.js
+            └── WorkflowsDashboard
         ├── common
         ├── utils
         ├── AppRouter.js
@@ -42,7 +42,7 @@ This component contains the editor of the workflow. Ref: [WorkflowEditor](https:
 
 ## `src/Services/rest`
 
-The Services/rest folder contains the objects that use the API. All the arguments received and objects returned from these services are plain object or primitives. However the structure of objects may differ from the JSON received/sent to the API. Because of this, services have methods to convert the JSON representation to the one used in the application and vice versa.
+The Services/rest folder contains the objects that use the API. All the arguments received and objects returned from these services are plain object or primitives. However the structure of these objects may differ from the JSON received/sent to the API. Because of this, services have methods to convert the JSON representation to the one used in the application and vice versa.
 
 ## `src/Services/RunnableWorkflowService`
 
