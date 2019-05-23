@@ -56,9 +56,10 @@ RunnableWorkflowService
 The RunnableWorkflowService uses the WorkflowsService and RunsService (both in Services/rest) to merge these entities together, since they are used by the same components throughout the components in the Workflow folder.
 
 Notes:
-- This services also contains the polling logic, to keep the application updated with the status of runs associated to workflows;
+- This service also contains the polling logic used to keep the application updated with the status of runs associated to workflows;
 - Objects returned by this service are instances of classes declared in the models subfolder;
-- Since do blocks have two runs (publish and wait), the adapters/DoBlockRunAdapter.js can be used to treat these two runs as a single one;
+- Since do blocks have two runs (publish and wait), the `adapters/DoBlockRunAdapter.js` can be used to treat these two runs as a single one;
+
 
 TODO: Document about which run is considered as running
 
