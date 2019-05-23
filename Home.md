@@ -1,9 +1,9 @@
 # Servant-web Developer documentation
-* [Structure of the project](https://github.com/TrentoCrowdAI/servant-web/wiki/dev-structure-of-the-project)
-* [Graph editor](https://github.com/TrentoCrowdAI/servant-web/wiki/dev-workflow-editor)
-* [Workflows and Runs](https://github.com/TrentoCrowdAI/servant-web/wiki/dev-workflows-and-Runs)
-* [How to add new block types or parameters](https://github.com/TrentoCrowdAI/servant-web/wiki/dev-add-block-type-or-parameters)
-* [Tests](https://github.com/TrentoCrowdAI/servant-web/wiki/dev-tests)
+* [Structure of the project](https://github.com/TrentoCrowdAI/servant-web/wiki/DEV---structure-of-the-project)
+* [Graph editor](https://github.com/TrentoCrowdAI/servant-web/wiki/DEV---workflow-editor)
+* [Workflows and Runs](https://github.com/TrentoCrowdAI/servant-web/wiki/DEV---workflows-and-Runs)
+* [How to add new block types or parameters](https://github.com/TrentoCrowdAI/servant-web/wiki/DEV---add-block-type-or-parameters)
+* [Tests](https://github.com/TrentoCrowdAI/servant-web/wiki/DEV---tests)
 
 
 # Servant-web User documentation

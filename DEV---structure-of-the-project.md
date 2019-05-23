@@ -34,11 +34,11 @@ The public folder contains the index.html file and some other static resources (
 
 ## `src/Components`
 
-The Components folder contains all the react components, grouped by folder. Every folder contains different number of subfolders, since some components are more complex than others. Moreover, the `Components` folder contains the Layout component, which defines the layout used in all the application, and the AppRouter component, which defines the router of the app. Ref: [Authentication and routes](https://github.com/TrentoCrowdAI/servant-web/wiki/dev-authentication-and-routes) 
+The Components folder contains all the react components, grouped by folder. Every folder contains different number of subfolders, since some components are more complex than others. Moreover, the `Components` folder contains the Layout component, which defines the layout used in all the application, and the AppRouter component, which defines the router of the app. Ref: [Authentication and routes](https://github.com/TrentoCrowdAI/servant-web/wiki/DEV---authentication-and-routes) 
 
 ## `src/Components/Workflows/WorkflowsDashboard`
 
-This component contains the editor of the workflow. Ref: [WorkflowEditor](https://github.com/TrentoCrowdAI/servant-web/wiki/dev-workflow-editor)
+This component contains the editor of the workflow. Ref: [WorkflowEditor](https://github.com/TrentoCrowdAI/servant-web/wiki/DEV---workflow-editor)
 
 ## `src/Services/rest`
 
@@ -46,4 +46,4 @@ The Services/rest folder contains the objects that use the API. All the argument
 
 ## `src/Services/RunnableWorkflowService`
 
-Ref: [Workflow-and-Runs](https://github.com/TrentoCrowdAI/servant-web/wiki/dev-workflow-and-runs)
+Ref: [Workflow-and-Runs](https://github.com/TrentoCrowdAI/servant-web/wiki/DEV---workflow-and-runs)
