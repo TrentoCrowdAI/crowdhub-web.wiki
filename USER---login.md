@@ -6,4 +6,6 @@ On the other end, if you want to create a project or collaborate in an existing 
 To login in servant you need to have a Google account.
 When you open servant and you are not authenticated, you should be redirected to a page that contains a button to sign in with Google.
 
+![Login with Google](https://raw.githubusercontent.com/wiki/TrentoCrowdAI/servant-web/images/login-with-google.png)
+
 Press the Sign in button and choose which account you want to use (if you have multiple Google accounts). After that you should be redirected to the list of your projects.
