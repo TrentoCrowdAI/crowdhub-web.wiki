@@ -29,6 +29,6 @@ On the left and right side of each block the is a box that becomes visible when 
 
 When the port is visible drag a line to the block that you want to connect.
 The port on the left of each block is the input port, while the port on the right is the output.
-You can connect multiple input blocks to the same output port of a block.
+You can connect multiple blocks to the same port.
 
 ![Mouse over port](https://raw.githubusercontent.com/wiki/TrentoCrowdAI/servant-web/images/workflow-connecting-port.png)
