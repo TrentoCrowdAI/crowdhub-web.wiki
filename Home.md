@@ -14,3 +14,5 @@
 * [Create a workflow](https://github.com/TrentoCrowdAI/servant-web/wiki/USER---create-a-workflow)
 	* [Configure a block](https://github.com/TrentoCrowdAI/servant-web/wiki/USER---configure-a-block)
 * [Run a workflow](https://github.com/TrentoCrowdAI/servant-web/wiki/USER---run-a-workflow)
+* [Add collaborators to project](https://github.com/TrentoCrowdAI/servant-web/wiki/USER---add-collaborators-to-project)
+* [Share a workflow](https://github.com/TrentoCrowdAI/servant-web/wiki/USER---share-a-workflow)
