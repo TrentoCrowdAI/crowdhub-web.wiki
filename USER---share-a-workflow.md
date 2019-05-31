@@ -1,4 +1,4 @@
-You can decide to share publicly a workflow with a simple click. To do so, open the project that contains your workflow and click the share icon on the row of the workflow you want to share.
+You can decide to publicly share (in read only mode) a workflow with a simple click. To do so, open the project that contains your workflow and click the share icon on the row of the workflow you want to share.
 
 ![Share a workflow](https://raw.githubusercontent.com/wiki/TrentoCrowdAI/servant-web/images/share-a-workflow.png)
 
