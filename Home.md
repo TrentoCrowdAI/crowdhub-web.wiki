@@ -1,5 +1,6 @@
 # Servant-web Developer documentation
 * [Structure of the project](https://github.com/TrentoCrowdAI/servant-web/wiki/DEV---structure-of-the-project)
+* [Authentication and routes](https://github.com/TrentoCrowdAI/servant-web/wiki/DEV---authentication-and-routes)
 * [Graph editor](https://github.com/TrentoCrowdAI/servant-web/wiki/DEV---workflow-editor)
 * [Workflows and Runs](https://github.com/TrentoCrowdAI/servant-web/wiki/DEV---workflows-and-runs)
 * [How to add new block types or parameters](https://github.com/TrentoCrowdAI/servant-web/wiki/DEV---add-block-type-or-parameters)
