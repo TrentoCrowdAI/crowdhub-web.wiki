@@ -6,7 +6,7 @@ Once you've create a workflow you can click on its id or name on the table to op
 
 ## Layout of the editor
 
-![Workflow editor](https://raw.githubusercontent.com/wiki/TrentoCrowdAI/servant-web/images/empty-workflow-graph.png)
+![Workflow editor](https://raw.githubusercontent.com/wiki/TrentoCrowdAI/crowdhub-web/images/empty-workflow-graph.png)
 
 On the left you can find a sidebar with a list of blocks that can be dragged in the graph on the center.
 On the right there is a sidebar that allows you to change properties of the workflow when none of the block is selected. When a block is selected you can find the properties of the selected block.
@@ -25,10 +25,10 @@ Currently there are two types of blocks:
 
 On the left and right side of each block the is a box that becomes visible when you move your mouse over.
 
-![Mouse over port](https://raw.githubusercontent.com/wiki/TrentoCrowdAI/servant-web/images/workflow-over-port.png)
+![Mouse over port](https://raw.githubusercontent.com/wiki/TrentoCrowdAI/crowdhub-web/images/workflow-over-port.png)
 
 When the port is visible drag a line to the block that you want to connect.
 The port on the left of each block is the input port, while the port on the right is the output.
 You can connect multiple blocks to the same port.
 
-![Mouse over port](https://raw.githubusercontent.com/wiki/TrentoCrowdAI/servant-web/images/workflow-connecting-port.png)
+![Mouse over port](https://raw.githubusercontent.com/wiki/TrentoCrowdAI/crowdhub-web/images/workflow-connecting-port.png)

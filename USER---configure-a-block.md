@@ -1,7 +1,7 @@
 To configure a block just select it. The sidebar on the right will change to show the controls to edit the properties of the block.
 
 Example with a lambda block:
-![Lambda block selected](https://raw.githubusercontent.com/wiki/TrentoCrowdAI/servant-web/images/workflow-lambda-block-selected.png)
+![Lambda block selected](https://raw.githubusercontent.com/wiki/TrentoCrowdAI/crowdhub-web/images/workflow-lambda-block-selected.png)
 
 
 ### Label of a block
@@ -26,17 +26,17 @@ Most of the properties are simple number or texts, but there are you properties 
 
 ### Job design
 
-![Do block selected](https://raw.githubusercontent.com/wiki/TrentoCrowdAI/servant-web/images/workflow-do-block-selected.png)
+![Do block selected](https://raw.githubusercontent.com/wiki/TrentoCrowdAI/crowdhub-web/images/workflow-do-block-selected.png)
 
 When you drag a do block on the graph the do block doesn't have a design job. You can decide to create the design starting from scratch or using a predefined template.
 
-![Do block selected](https://raw.githubusercontent.com/wiki/TrentoCrowdAI/servant-web/images/pick-do-design-template.png)
+![Do block selected](https://raw.githubusercontent.com/wiki/TrentoCrowdAI/crowdhub-web/images/pick-do-design-template.png)
 
 Independently from what you choose, you'll then open the design editor, which is also based on drag and drop.
 
 Example of the job design editor having chosen the Text highlight template:
 
-![Job design editor](https://raw.githubusercontent.com/wiki/TrentoCrowdAI/servant-web/images/job-design-editor.png)
+![Job design editor](https://raw.githubusercontent.com/wiki/TrentoCrowdAI/crowdhub-web/images/job-design-editor.png)
 
 
 Like in the workflow editor, on the left you can find a list of available blocks. On the right you can see the blocks used by your design. Whe you open the editor each block is collapsed, but you can see all the properties clicking on the little arrow on the right.
@@ -48,7 +48,7 @@ You may want to prevent workers from jumping from one job to the other. To imple
 
 You define a blocking context in the properties of the workflow:
 
-![Workflow blocking contexts](https://raw.githubusercontent.com/wiki/TrentoCrowdAI/servant-web/images/workflow-blocking-contexts.png)
+![Workflow blocking contexts](https://raw.githubusercontent.com/wiki/TrentoCrowdAI/crowdhub-web/images/workflow-blocking-contexts.png)
 
 Each blocking context has a name, a color and a text that will be shown to the worker if he/she tries to work on a job of the same blocking context in which he/she already worked.
 

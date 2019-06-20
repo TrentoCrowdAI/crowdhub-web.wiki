@@ -34,7 +34,7 @@ For example, if you want to add a block which generates random numbers and which
 
 ## Add a new type of parameter
 
-if you want to add a new type of parameter you need to create a ParameterModel and a ParameterWidget. Then you need to register the parameter. If a parameter doesn't use any other parameter (that is, its widget doesn't use the ParametersEnginge component), you can register you parameter in the `primitive.js` file. Otherwise (like the DoDesignParameter, Ref [DoDesignParameter](https://github.com/TrentoCrowdAI/servant-web/wiki/DEV---job-design) you need to register your new parameter in the `index.js` file.
+if you want to add a new type of parameter you need to create a ParameterModel and a ParameterWidget. Then you need to register the parameter. If a parameter doesn't use any other parameter (that is, its widget doesn't use the ParametersEnginge component), you can register you parameter in the `primitive.js` file. Otherwise (like the DoDesignParameter, Ref [DoDesignParameter](https://github.com/TrentoCrowdAI/crowdhub-web/wiki/DEV---job-design) you need to register your new parameter in the `index.js` file.
 
 ## Add a new type of block
 
